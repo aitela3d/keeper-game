@@ -131,7 +131,8 @@ You need a Mac with Apple silicon and macOS 13 or later (tested on macOS 27).
 3. Open Keeper. The first time, macOS says it could not verify the app, because it is a free app that is not notarized by Apple.
    Click **Done**, then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
 
-The first launch takes up to half a minute, the next ones a few seconds. The game opens in Russian on a Russian system and in English on any other, and the
+The very first launch takes a minute or two behind the title screen: macOS prepares the graphics for your Mac, and the fans may spin up.
+It happens once, after that the game opens in a few seconds. It starts in Russian on a Russian system and in English on any other, and the
 language can be changed in the settings.
 
 | | |
