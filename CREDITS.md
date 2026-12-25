@@ -108,5 +108,5 @@ Every downloaded material is CC0 (public domain). Nothing here needs attribution
 
 ## Engine
 
-Godot Engine 4.7, MIT licence, © Godot Engine contributors. The full text is in `LICENSE-GODOT.txt`, and the licences of the libraries
+Godot Engine 4.7, MIT licence, © Godot Engine contributors. The full text is in `docs/licenses/godot.txt`, and the licences of the libraries
 inside the engine are in https://github.com/godotengine/godot/blob/master/COPYRIGHT.txt

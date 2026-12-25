@@ -12,7 +12,7 @@ eng="$(readlink -f "$(command -v godot)")"; [[ "$eng" == *Contents/MacOS* ]] || 
 lipo "$eng" -thin arm64 -output "$app/Contents/MacOS/Smotritel" 2>/dev/null || cp "$eng" "$app/Contents/MacOS/Smotritel"
 chmod +x "$app/Contents/MacOS/Smotritel"
 mv build/smotritel.pck "$app/Contents/Resources/Smotritel.pck"; cp assets/icon/icon.icns "$app/Contents/Resources/icon.icns"
-cp CREDITS.md LICENSE-GODOT.txt "$app/Contents/Resources/"
+cp CREDITS.md docs/licenses/godot.txt "$app/Contents/Resources/"
 cat > "$app/Contents/Info.plist" <<P
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">

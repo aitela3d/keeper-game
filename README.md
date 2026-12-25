@@ -179,5 +179,5 @@ want to find them yourself.
 
 ## License
 
-The code is under the [MIT license](LICENSE). The downloaded materials are CC0. Godot Engine is under the MIT license, see
-[LICENSE-GODOT.txt](LICENSE-GODOT.txt).
+The code is under the [MIT license](LICENSE). The downloaded materials are CC0. Godot Engine is under the MIT license too, see
+[its text](docs/licenses/godot.txt).

@@ -3,4 +3,5 @@ build/
 raw/
 *.blend1
 .DS_Store
+docs/shots/tmp/
 __pycache__/
