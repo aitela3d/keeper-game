@@ -1,0 +1,19 @@
+{
+ "textures": {
+  "sandstone_cracks": "2k", "worn_plaster_wall": "2k", "rusty_painted_metal": "2k", "rusty_metal_04": "2k",
+  "rust_coarse_01": "2k", "metal_plate": "1k", "metal_plate_02": "2k", "weathered_planks": "2k", "rough_wood": "1k",
+  "worn_corrugated_iron": "1k", "rough_concrete": "1k", "green_metal_rust": "2k", "brown_leather": "1k",
+  "medieval_red_brick": "2k", "roof_slates_02": "2k", "walnut_veneer_02": "1k", "rough_linen": "1k"
+ },
+ "models": {
+  "barrel_03": "1k", "wine_barrel_01": "1k", "lifebuoy": "1k", "wooden_crate_01": "1k", "wooden_crate_02": "1k",
+  "vintage_suitcase": "1k", "ocean_buoy": "1k", "lateral_sea_marker": "1k", "metal_jerrycan": "1k", "Lantern_01": "1k",
+  "vintage_radio_transceiver": "1k", "rubber_duck_toy": "1k", "mantel_clock_01": "1k", "treasure_chest": "1k",
+  "old_tyre": "1k", "utility_box_01": "1k", "industrial_wall_lamp": "1k", "caged_hanging_light": "1k",
+  "old_bed_frame": "1k", "wooden_table_02": "1k", "bench_vice_01": "1k", "wooden_bookshelf_worn": "1k",
+  "metal_toolbox": "1k", "small_lpg_tank": "1k", "wooden_bucket_01": "1k", "old_military_crate": "1k",
+  "hanging_industrial_lamp": "1k", "modular_industrial_pipes_01": "1k", "wooden_stool_01": "1k", "wooden_lantern_01": "1k",
+  "ArmChair_01": "1k", "Rockingchair_01": "1k", "GreenChair_01": "1k",
+  "Ukulele_01": "1k", "potted_plant_04": "1k", "fancy_picture_frame_01": "1k"
+ }
+}

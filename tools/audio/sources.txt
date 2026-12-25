@@ -1,0 +1,38 @@
+100-cc0-metal-and-wood-sfx 100-CC0-wood-metal-SFX.zip
+25-cc0-bang-firework-sfx 25-CC0-bang-sfx.zip
+40-cc0-water-splash-slime-sfx water-splash-slime-sfx.zip
+6-short-water-splashes ezwa-water_splash.7z
+75-cc0-breaking-falling-hit-sfx sfx_breaking_and_falling.zip
+30-cc0-sfx-loops sfx_loops.zip
+amb-rain-loop-1 amb_rain_loop_1.ogg
+battle-at-sea cannon_fire_1.ogg cannon_miss_1.ogg cannon_hit_ship_short.ogg
+beach-ocean-waves wave_01_cc0-18363__jasinski__alkaibeach.flac wave_02_cc0-18363__jasinski__alkaibeach.flac wave_03_cc0-18363__jasinski__alkaibeach.flac wave_04_cc0-18363__jasinski__alkaibeach.flac
+water-waves wave_01_cc0-11505__transitking__wavesound.flac wave_02_cc0-11505__transitking__wavesound.flac wave_03_cc0-11505__transitking__wavesound.flac wave_04_cc0-11505__transitking__wavesound.flac
+chain-winch-sounds winch.zip
+fantozzis-footsteps-grasssand-stone Fantozzi-footsteps.7z
+mechanical-sounds clank1.wav lightclunk1.wav lightclunk2.wav mechanical1.wav mechanical2.wav rattle1.wav squeakyclick1.wav squeakyclick2.wav
+metal-impact-sounds bing1.wav bong1.wav clink1_0.wav clink2.wav clink3.wav thud2.wav thud3.wav
+mild-wind-background-noise wind%20background%20noise%202.wav
+storm-arwen-2022 storm_arwen_2022.flac
+tree-creaking tree_creak.flac
+metal-interactions metal_interactions.7z
+low-rumbling low-rumbling-176033.mp3
+metal-footsteps-on-concrete metal_steps_48k24b.7z
+sound-effects-pack Owlish%20Media%20Sound%20Effects.zip
+80-cc0-creature-sfx 80-CC0-creature-SFX_0.zip
+80-cc0-creture-sfx-2 80-CC0-creature-sfx-2.zip
+bear-growls bear.zip
+camel-groan camel.zip
+gorilla-sounds gorilla.zip
+penguin-sounds penguin.zip
+sheep-baa sheep_baa.flac
+donkey-bray donkey_bray_-_starninjas_0.ogg
+yak-imitation yak.flac
+peacock-scream peacockscream.flac
+dog-growl dog-growl.ogg
+boar-0 boar_0.ogg
+cc0-deep-monster-roar monster_roar.wav
+ghost-breath ghostbreath.flac
+monster-or-beast-sounds monsters_or_beasts.7z
+animal-or-beast-sounds beast_or_animal.7z
+button-click-sound-effect-cc0public-domain qubodup-click.zip

@@ -1,0 +1,285 @@
+{
+ "day": {
+  "cycle_minutes": 60,
+  "dawn": 5,
+  "day": 30,
+  "dusk": 5,
+  "night": 20,
+  "first_day_minutes_left": 1.5
+ },
+ "weather": {
+  "even": 3.0,
+  "min_minutes": 5,
+  "max_minutes": 10,
+  "blend_seconds_min": 60,
+  "blend_seconds_max": 90,
+  "first": "overcast",
+  "types": {
+   "clear": {
+    "next": [
+     "haze",
+     "overcast",
+     "snow",
+     "rain"
+    ],
+    "bite": 1.1,
+    "loot": {
+     "cargo": 1.0,
+     "parts": 1.15,
+     "strange": 0.8
+    }
+   },
+   "overcast": {
+    "next": [
+     "haze",
+     "rain",
+     "clear",
+     "snow",
+     "storm",
+     "fog"
+    ],
+    "bite": 1.0,
+    "loot": {}
+   },
+   "haze": {
+    "next": [
+     "storm",
+     "overcast",
+     "fog",
+     "clear",
+     "rain",
+     "snow"
+    ],
+    "bite": 0.95,
+    "loot": {
+     "strange": 1.1
+    }
+   },
+   "fog": {
+    "next": [
+     "haze",
+     "overcast",
+     "clear",
+     "rain",
+     "snow"
+    ],
+    "bite": 0.9,
+    "loot": {
+     "cargo": 0.85,
+     "strange": 1.8
+    },
+    "veil": 0.6
+   },
+   "rain": {
+    "next": [
+     "overcast",
+     "haze",
+     "storm",
+     "clear",
+     "fog"
+    ],
+    "bite": 0.72,
+    "loot": {
+     "cargo": 1.05
+    }
+   },
+   "storm": {
+    "next": [
+     "rain",
+     "overcast",
+     "clear",
+     "haze",
+     "snow"
+    ],
+    "bite": 0.8,
+    "loot": {
+     "cargo": 1.35,
+     "parts": 1.25,
+     "strange": 0.9
+    },
+    "supply": 1.15
+   },
+   "snow": {
+    "next": [
+     "overcast",
+     "haze",
+     "fog",
+     "clear",
+     "storm"
+    ],
+    "bite": 1.05,
+    "loot": {
+     "cargo": 1.1,
+     "strange": 1.25
+    }
+   }
+  },
+  "note": "even: насколько сильнее тянет к погоде, которой давно не было, 0: всё равно. Так все виды выходят поровну. next: куда погода может перейти. bite: ожидание поклёвки. loot: во сколько раз чаще или реже группа находок. veil: доля ночных странных находок днём."
+ },
+ "drift": {
+  "interval_min": 9,
+  "interval_max": 21,
+  "max_visible": 6,
+  "max_empty_seconds": 40,
+  "nudge_seconds": 7,
+  "start_count": 4,
+  "speed_min": 0.7,
+  "speed_max": 1.4,
+  "near_radius": 20,
+  "far_radius": 54,
+  "life_radius": 105
+ },
+ "lamp": {
+  "blend_seconds": 1.5,
+  "levels": [
+   {
+    "name": "Темно",
+    "power": 0.0,
+    "rare": 1.0
+   },
+   {
+    "name": "Вполсилы",
+    "power": 0.45,
+    "rare": 1.35
+   },
+   {
+    "name": "Полный луч",
+    "power": 1.0,
+    "rare": 1.8
+   }
+  ]
+ },
+ "visits": {
+  "note": "Чудища за сутки: день и ночь в долях от их длины. lever: при каком рычаге лампы приходит. first: когда приходит самое первое ночное. wait: сколько секунд подождать, если смотритель только что вышел наружу.",
+  "day": [
+   {
+    "from": 0.15,
+    "to": 0.75,
+    "until": 0.95,
+    "lever": 0
+   }
+  ],
+  "night": [
+   {
+    "from": 0.06,
+    "to": 0.2,
+    "until": 0.36,
+    "lever": 1
+   },
+   {
+    "from": 0.4,
+    "to": 0.54,
+    "until": 0.68,
+    "lever": 2
+   },
+   {
+    "from": 0.72,
+    "to": 0.84,
+    "until": 0.95,
+    "lever": 1
+   }
+  ],
+  "first": 0.03,
+  "wait": [
+   8,
+   20
+  ]
+ },
+ "guests": {
+  "ahead": 2,
+  "ahead_k": 0.7,
+  "old_k": 0.85,
+  "new_k": 4.0,
+  "memory": 14,
+  "early_pay": 0.7,
+  "calls": 2,
+  "quiet": [
+   25,
+   50
+  ],
+  "lone_min": 300,
+  "lone_max": 560,
+  "rest": 0.6
+ },
+ "harpoon": {
+  "speed": 90,
+  "range": 60,
+  "damage": 34,
+  "head_multiplier": 2.5,
+  "reel_min_seconds": 3.0,
+  "reel_max_seconds": 6.0,
+  "reel_kg_scale": 70.0,
+  "zoom": 2.0,
+  "miss_return_seconds": 1.3,
+  "reload_seconds": 1.1,
+  "show_seconds": 1.5,
+  "item_radius": 0.35
+ },
+ "conditions": [
+  {
+   "id": "rusty",
+   "name": "ржавая",
+   "weight": 45,
+   "scrap": 1.0
+  },
+  {
+   "id": "worn",
+   "name": "потёртая",
+   "weight": 33,
+   "scrap": 1.25
+  },
+  {
+   "id": "good",
+   "name": "хорошая",
+   "weight": 17,
+   "scrap": 1.6
+  },
+  {
+   "id": "mint",
+   "name": "как новая",
+   "weight": 5,
+   "scrap": 2.4
+  }
+ ],
+ "fishing": {
+  "bite_min": 30,
+  "bite_max": 180,
+  "bite_mean": 90,
+  "fight_base": 9.0,
+  "fight_log": 7.0,
+  "value_k": 8.0,
+  "net_value_k": 0.35
+ },
+ "hoist": {
+  "price": 60,
+  "seconds": 3.4
+ },
+ "rifle": {
+  "range": 170,
+  "heavy_damage": 1.5,
+  "heavy_count": 10,
+  "heavy_price": 135
+ },
+ "watch": {
+  "coins": 30
+ },
+ "economy": {
+  "fade_old": 0.8,
+  "hunt_k": 1.42,
+  "hunt_tier": 0.35,
+  "crane_k": 1.0,
+  "first_pause_minutes": 3.0,
+  "pause_grow": 1.33,
+  "max_pause_minutes": 30.0,
+  "price_k": 1.5
+ },
+ "music": {
+  "turn_minutes": 6,
+  "fade_seconds": 6,
+  "rest_seconds": 25
+ },
+ "save": {
+  "version": 1,
+  "copies": 3
+ }
+}

@@ -1,0 +1,1060 @@
+{
+ "ref01": {
+  "pos": [
+   -19.0,
+   5.2,
+   74
+  ],
+  "look": [
+   -19.0,
+   14.6,
+   0
+  ],
+  "fov": 33.0,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "ref": "01_mayak_den"
+ },
+ "ref02": {
+  "pos": [
+   6,
+   3.4,
+   78
+  ],
+  "look": [
+   6,
+   10.5,
+   0
+  ],
+  "fov": 40.0,
+  "at": 50,
+  "weather": "rain",
+  "lamp": 2,
+  "ref": "02_noch_luch",
+  "beam": [
+   -68,
+   -6
+  ]
+ },
+ "ref03": {
+  "pos": [
+   -1.75,
+   26.0,
+   -2.75
+  ],
+  "look": [
+   -1.35,
+   25.35,
+   -5.2
+  ],
+  "fov": 62,
+  "at": 36.6,
+  "weather": "overcast",
+  "lamp": 0,
+  "gun": [
+   24,
+   6
+  ],
+  "ref": "03_galereya_garpun"
+ },
+ "ref07": {
+  "pos": [
+   0,
+   88,
+   78
+  ],
+  "look": [
+   0,
+   12,
+   -4
+  ],
+  "fov": 34.0,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "ref": "07_okean_sverhu"
+ },
+ "ref09": {
+  "pos": [
+   3.05,
+   25.75,
+   1.3
+  ],
+  "look": [
+   8.5,
+   24.5,
+   -2.2
+  ],
+  "fov": 56,
+  "at": 50,
+  "weather": "overcast",
+  "lamp": 1,
+  "ref": "09_ogonek",
+  "beam": [
+   90,
+   -8
+  ]
+ },
+ "tower": {
+  "pos": [
+   4.5,
+   17,
+   17
+  ],
+  "look": [
+   0.5,
+   16.5,
+   0
+  ],
+  "fov": 50,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "ref": "10_mayak_krupno"
+ },
+ "legs": {
+  "pos": [
+   -4,
+   2.6,
+   20
+  ],
+  "look": [
+   1,
+   3.6,
+   4
+  ],
+  "fov": 50,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "ref": "01_mayak_den"
+ },
+ "ref11": {
+  "pos": [
+   -0.95,
+   25.45,
+   -4.15
+  ],
+  "look": [
+   -0.05,
+   25.0,
+   -4.8
+  ],
+  "fov": 52,
+  "at": 21,
+  "weather": "rain",
+  "lamp": 0,
+  "gun": [
+   24,
+   6
+  ],
+  "ref": "11_garpun_krupno"
+ },
+ "aim": {
+  "pos": [
+   -0.52,
+   25.55,
+   -4.25
+  ],
+  "look": [
+   -0.52,
+   13.0,
+   -30.95
+  ],
+  "fov": 70,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "gun": [
+   0,
+   -24.5
+  ],
+  "ref": "11_garpun_krupno"
+ },
+ "ref04": {
+  "space": "card",
+  "pos": [
+   0,
+   1.45,
+   2.55
+  ],
+  "look": [
+   0,
+   1.5,
+   0
+  ],
+  "fov": 60,
+  "at": 20,
+  "weather": "rain",
+  "lamp": 0,
+  "ref": "04_videokarta"
+ },
+ "ref12": {
+  "space": "card",
+  "pos": [
+   0.3,
+   1.7,
+   1.15
+  ],
+  "look": [
+   0.05,
+   1.62,
+   -0.35
+  ],
+  "fov": 48,
+  "at": 20,
+  "weather": "rain",
+  "lamp": 0,
+  "ref": "12_videokarta_krupno"
+ },
+ "ref06": {
+  "space": "shop",
+  "pos": [
+   -1.05,
+   1.72,
+   0.35
+  ],
+  "look": [
+   0.1,
+   1.22,
+   -1.9
+  ],
+  "fov": 60,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "ref": "06_masterskaya"
+ },
+ "ref08": {
+  "space": "shop",
+  "pos": [
+   0.35,
+   1.35,
+   1.15
+  ],
+  "look": [
+   2.4,
+   1.02,
+   0.75
+  ],
+  "fov": 56,
+  "at": 20,
+  "weather": "rain",
+  "lamp": 0,
+  "ref": "08_kojka"
+ },
+ "tower_night": {
+  "pos": [
+   4.5,
+   17,
+   17
+  ],
+  "look": [
+   0.5,
+   16.5,
+   0
+  ],
+  "fov": 50,
+  "at": 50,
+  "weather": "rain",
+  "lamp": 2,
+  "beam": [
+   -68,
+   -6
+  ],
+  "ref": "10_mayak_krupno"
+ },
+ "gun_night": {
+  "pos": [
+   -0.52,
+   25.55,
+   -4.25
+  ],
+  "look": [
+   -0.52,
+   20,
+   -30.95
+  ],
+  "fov": 70,
+  "at": 50,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -12,
+   -20
+  ],
+  "gun": [
+   0,
+   -12
+  ],
+  "ref": "02_noch_luch"
+ },
+ "gun_night2": {
+  "pos": [
+   -0.6,
+   25.5,
+   -4.29
+  ],
+  "look": [
+   -0.6,
+   17.5,
+   -30.95
+  ],
+  "fov": 70,
+  "at": 50,
+  "weather": "rain",
+  "lamp": 2,
+  "beam": [
+   0,
+   -27
+  ],
+  "gun": [
+   0,
+   -16
+  ],
+  "ref": "02_noch_luch"
+ },
+ "floor": {
+  "pos": [
+   -1.9,
+   25.7,
+   -1.6
+  ],
+  "look": [
+   -2.6,
+   24.0,
+   -3.2
+  ],
+  "fov": 60,
+  "at": 36.6,
+  "weather": "overcast",
+  "lamp": 0,
+  "ref": "03_galereya_garpun"
+ },
+ "floor_day": {
+  "pos": [
+   -1.9,
+   25.7,
+   -1.6
+  ],
+  "look": [
+   -2.6,
+   24.0,
+   -3.2
+  ],
+  "fov": 60,
+  "at": 20,
+  "weather": "rain",
+  "lamp": 0,
+  "ref": "03_galereya_garpun"
+ },
+ "ref10": {
+  "pos": [
+   -1,
+   14,
+   36
+  ],
+  "look": [
+   -1,
+   18.2,
+   0
+  ],
+  "fov": 38,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "ref": "10_mayak_krupno"
+ },
+ "night_guest": {
+  "pos": [
+   -0.6,
+   25.5,
+   -4.29
+  ],
+  "look": [
+   -0.6,
+   21,
+   -30.95
+  ],
+  "fov": 75,
+  "at": 50,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -3,
+   -31
+  ],
+  "gun": [
+   0,
+   -16
+  ],
+  "creature": [
+   -4,
+   34
+  ],
+  "ref": "02_noch_luch"
+ },
+ "night_guest_near": {
+  "pos": [
+   1,
+   6,
+   -20
+  ],
+  "look": [
+   -2.4,
+   4.0,
+   -34
+  ],
+  "fov": 52,
+  "at": 50,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -4,
+   -36
+  ],
+  "creature": [
+   -4,
+   34
+  ],
+  "ref": "02_noch_luch"
+ },
+ "night_guest_zoom": {
+  "pos": [
+   -0.6,
+   25.5,
+   -4.29
+  ],
+  "look": [
+   -2.3,
+   4.5,
+   -34.95
+  ],
+  "fov": 30,
+  "at": 50,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -3,
+   -31
+  ],
+  "gun": [
+   0,
+   -16
+  ],
+  "creature": [
+   -4,
+   34
+  ],
+  "ref": "02_noch_luch"
+ },
+ "icon": {
+  "pos": [
+   -16,
+   9,
+   34
+  ],
+  "look": [
+   1.2,
+   18.6,
+   0
+  ],
+  "fov": 34,
+  "at": 39.2,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -62,
+   -4
+  ],
+  "ref": "02_noch_luch"
+ },
+ "beast_day": {
+  "pos": [
+   3,
+   5,
+   -19
+  ],
+  "look": [
+   0,
+   4.4,
+   -30
+  ],
+  "fov": 62,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -4,
+   -36
+  ],
+  "creature": [
+   0,
+   30
+  ],
+  "ref": "02_noch_luch"
+ },
+ "beast_head": {
+  "pos": [
+   1.9,
+   10.6,
+   -23.2
+  ],
+  "look": [
+   0,
+   8.7,
+   -27.4
+  ],
+  "fov": 40,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -4,
+   -36
+  ],
+  "creature": [
+   0,
+   30
+  ],
+  "ref": "02_noch_luch"
+ },
+ "shelves": {
+  "space": "shop",
+  "pos": [
+   1.55,
+   1.62,
+   -0.35
+  ],
+  "look": [
+   -2.6,
+   1.25,
+   0.35
+  ],
+  "fov": 62,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "shelves2": {
+  "space": "shop",
+  "pos": [
+   0.35,
+   1.62,
+   -1.2
+  ],
+  "look": [
+   -1.5,
+   1.2,
+   2.5
+  ],
+  "fov": 62,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "shelf_near": {
+  "space": "shop",
+  "pos": [
+   -1.45,
+   1.5,
+   -0.6
+  ],
+  "look": [
+   -2.6,
+   1.35,
+   -1.0
+  ],
+  "fov": 50,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "late_day": {
+  "pos": [
+   -22.0,
+   13.0,
+   -24.0
+  ],
+  "look": [
+   0.0,
+   14.5,
+   0.0
+  ],
+  "fov": 52,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "bought": 0
+ },
+ "late_day2": {
+  "pos": [
+   -22.0,
+   13.0,
+   -24.0
+  ],
+  "look": [
+   0.0,
+   14.5,
+   0.0
+  ],
+  "fov": 52,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "bought": 9
+ },
+ "late_night": {
+  "pos": [
+   -22.0,
+   13.0,
+   -24.0
+  ],
+  "look": [
+   0.0,
+   14.5,
+   0.0
+  ],
+  "fov": 52,
+  "at": 50,
+  "weather": "overcast",
+  "lamp": 2,
+  "beam": [
+   -60,
+   6
+  ],
+  "bought": 9
+ },
+ "dock1": {
+  "pos": [
+   -10.4,
+   3.3,
+   -1.9
+  ],
+  "look": [
+   -16.0,
+   1.9,
+   0.9
+  ],
+  "fov": 70,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "hoist": 1,
+  "box": 7
+ },
+ "dock2": {
+  "pos": [
+   -14.9,
+   3.15,
+   -0.2
+  ],
+  "look": [
+   -17.2,
+   2.4,
+   1.5
+  ],
+  "fov": 62,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0
+ },
+ "dock3": {
+  "pos": [
+   -14.6,
+   3.1,
+   -1.6
+  ],
+  "look": [
+   -11.6,
+   2.3,
+   1.6
+  ],
+  "fov": 70,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "hoist": 1,
+  "box": 9
+ },
+ "dock4": {
+  "pos": [
+   -24.0,
+   4.2,
+   -9.0
+  ],
+  "look": [
+   -11.5,
+   5.4,
+   0.0
+  ],
+  "fov": 60,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0,
+  "hoist": 1,
+  "box": 9,
+  "bought": 4
+ },
+ "dock5": {
+  "pos": [
+   -10.6,
+   3.3,
+   0.3
+  ],
+  "look": [
+   -16.0,
+   2.2,
+   0.2
+  ],
+  "fov": 75,
+  "at": 45,
+  "weather": "overcast",
+  "lamp": 1,
+  "hoist": 1,
+  "box": 9,
+  "bought": 4
+ },
+ "dock6": {
+  "pos": [
+   -14.9,
+   3.15,
+   -1.2
+  ],
+  "look": [
+   -18.0,
+   2.6,
+   -1.2
+  ],
+  "fov": 70,
+  "at": 20,
+  "weather": "overcast",
+  "lamp": 0
+ },
+ "photo": {
+  "pos": [
+   30,
+   4.6,
+   66
+  ],
+  "look": [
+   2,
+   14.0,
+   0
+  ],
+  "fov": 36,
+  "at": 44.0,
+  "weather": "haze",
+  "lamp": 1,
+  "beam": [
+   -30,
+   2
+  ]
+ },
+ "ref05": {
+  "pos": [
+   -13.1,
+   3.0,
+   -0.35
+  ],
+  "look": [
+   -19.0,
+   1.95,
+   -3.3
+  ],
+  "fov": 58,
+  "at": 20,
+  "weather": "snow",
+  "lamp": 0,
+  "hoist": 1,
+  "box": 4
+ },
+ "sea_far": {
+  "pos": [
+   4.2,
+   25.7,
+   -3.6
+  ],
+  "look": [
+   30,
+   14,
+   -60
+  ],
+  "fov": 70,
+  "at": 20,
+  "weather": "clear",
+  "lamp": 0
+ },
+ "sea_night": {
+  "pos": [
+   4.2,
+   25.7,
+   -3.6
+  ],
+  "look": [
+   30,
+   20,
+   -60
+  ],
+  "fov": 70,
+  "at": 50,
+  "weather": "clear",
+  "lamp": 0
+ },
+ "roof_out": {
+  "pos": [
+   0.5,
+   25.7,
+   -3.2
+  ],
+  "look": [
+   -8,
+   18,
+   -40
+  ],
+  "fov": 75,
+  "at": 20,
+  "weather": "snow",
+  "lamp": 0
+ },
+ "whole": {
+  "pos": [
+   34,
+   3.4,
+   34
+  ],
+  "look": [
+   0,
+   14.5,
+   0
+  ],
+  "fov": 44,
+  "at": 20,
+  "weather": "storm",
+  "lamp": 0
+ },
+ "ref05b": {
+  "pos": [
+   -13.6,
+   3.0,
+   -1.7
+  ],
+  "look": [
+   -15.2,
+   2.1,
+   2.6
+  ],
+  "fov": 64,
+  "at": 20,
+  "weather": "snow",
+  "lamp": 0,
+  "hoist": 1,
+  "box": 6
+ },
+ "shop_e": {
+  "space": "shop",
+  "pos": [
+   -0.3,
+   1.6,
+   0.35
+  ],
+  "look": [
+   2.8,
+   1.4,
+   0
+  ],
+  "fov": 92,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "shop_w": {
+  "space": "shop",
+  "pos": [
+   0.8,
+   1.6,
+   0.35
+  ],
+  "look": [
+   -2.8,
+   1.4,
+   0
+  ],
+  "fov": 92,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "shop_n": {
+  "space": "shop",
+  "pos": [
+   0.8,
+   1.6,
+   0.35
+  ],
+  "look": [
+   0.6,
+   1.4,
+   -2.7
+  ],
+  "fov": 92,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "shop_s": {
+  "space": "shop",
+  "pos": [
+   0.8,
+   1.6,
+   0.35
+  ],
+  "look": [
+   0.6,
+   1.4,
+   2.7
+  ],
+  "fov": 92,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "watch": {
+  "space": "card",
+  "pos": [
+   1.0,
+   1.55,
+   1.75
+  ],
+  "look": [
+   1.18,
+   0.95,
+   0.4
+  ],
+  "fov": 50,
+  "at": 20,
+  "weather": "rain",
+  "lamp": 0,
+  "hours": 12.0,
+  "due": true
+ },
+ "knife": {
+  "space": "card",
+  "pos": [
+   -1.55,
+   1.3,
+   1.25
+  ],
+  "look": [
+   -0.72,
+   0.45,
+   -0.05
+  ],
+  "fov": 45,
+  "at": 20,
+  "weather": "rain",
+  "lamp": 0
+ },
+ "wall": {
+  "space": "shop",
+  "pos": [
+   1.35,
+   1.6,
+   0.9
+  ],
+  "look": [
+   1.6,
+   1.6,
+   2.6
+  ],
+  "fov": 52,
+  "at": 20,
+  "weather": "overcast"
+ },
+ "wall_a": {
+  "space": "shop",
+  "pos": [
+   1.35,
+   1.6,
+   0.9
+  ],
+  "look": [
+   1.6,
+   1.6,
+   2.6
+  ],
+  "fov": 52,
+  "at": 20,
+  "weather": "overcast",
+  "hours": 4.0
+ },
+ "wall_b": {
+  "space": "shop",
+  "pos": [
+   1.35,
+   1.6,
+   0.9
+  ],
+  "look": [
+   1.6,
+   1.6,
+   2.6
+  ],
+  "fov": 52,
+  "at": 20,
+  "weather": "overcast",
+  "hours": 12.0
+ },
+ "wall_c": {
+  "space": "shop",
+  "pos": [
+   1.35,
+   1.6,
+   0.9
+  ],
+  "look": [
+   1.6,
+   1.6,
+   2.6
+  ],
+  "fov": 52,
+  "at": 20,
+  "weather": "overcast",
+  "hours": 23.0
+ },
+ "shop_top": {
+  "space": "shop",
+  "pos": [
+   0.0,
+   2.7,
+   0.0
+  ],
+  "look": [
+   0.0,
+   0,
+   -0.01
+  ],
+  "fov": 100,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ },
+ "shop_x": {
+  "space": "shop",
+  "pos": [
+   -2.0,
+   1.9,
+   2.2
+  ],
+  "look": [
+   1.6,
+   0.7,
+   -0.8
+  ],
+  "fov": 75,
+  "at": 20,
+  "weather": "overcast",
+  "shelf": true
+ }
+}

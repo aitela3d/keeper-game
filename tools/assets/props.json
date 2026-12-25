@@ -1,0 +1,14 @@
+{
+ "barrel_03": {"tris": 1500}, "wine_barrel_01": {"tris": 4000}, "lifebuoy": {"tris": 5000, "rot": [90, 0, 0]},
+ "wooden_crate_01": {"tris": 3500}, "wooden_crate_02": {"tris": 3500}, "vintage_suitcase": {"tris": 6000},
+ "ocean_buoy": {"tris": 7000}, "lateral_sea_marker": {"tris": 7000}, "metal_jerrycan": {"tris": 4000, "scale": 1.4},
+ "Lantern_01": {"tris": 7000, "scale": 2.0}, "vintage_radio_transceiver": {"tris": 9000}, "rubber_duck_toy": {"tris": 4300, "scale": 2.0},
+ "mantel_clock_01": {"tris": 5000}, "treasure_chest": {"tris": 9000}, "old_tyre": {"tris": 2900, "origin": "center"},
+ "utility_box_01": {"tris": 4400, "origin": "base"}, "industrial_wall_lamp": {"tris": 4400}, "caged_hanging_light": {"tris": 7000},
+ "old_bed_frame": {"tris": 9000, "origin": "base"}, "wooden_table_02": {"tris": 500, "origin": "base"}, "bench_vice_01": {"tris": 2900, "origin": "base"},
+ "wooden_bookshelf_worn": {"tris": 5000, "origin": "base"}, "metal_toolbox": {"tris": 6000, "origin": "base"}, "small_lpg_tank": {"tris": 4000, "origin": "base"},
+ "wooden_bucket_01": {"tris": 4000, "origin": "base"}, "old_military_crate": {"tris": 5000, "origin": "base"}, "hanging_industrial_lamp": {"tris": 5000},
+ "modular_industrial_pipes_01": {"tris": 12400}, "wooden_stool_01": {"tris": 4000, "origin": "base"}, "wooden_lantern_01": {"tris": 5000, "origin": "base"},
+ "ArmChair_01": {"tris": 5600, "origin": "base"}, "Rockingchair_01": {"tris": 7000, "origin": "base"}, "GreenChair_01": {"tris": 4300, "origin": "base"},
+ "Ukulele_01": {"tris": 4500}, "potted_plant_04": {"tris": 6100, "origin": "base"}, "fancy_picture_frame_01": {"tris": 950}
+}

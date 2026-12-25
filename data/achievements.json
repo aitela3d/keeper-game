@@ -1,0 +1,513 @@
+{
+ "about": "need: все условия сразу. catches, kinds[:группа], beasts[:day|night], bought, branch:ветка, watches, looks, events, record:поле, stat:счётчик, set:набор, story:поле, have:находка.",
+ "groups": {
+  "catch": "Ловля",
+  "hunt": "Охота",
+  "fish": "Рыбалка",
+  "light": "Маяк",
+  "watch": "Вахта",
+  "strange": "Странное"
+ },
+ "list": [
+  {
+   "id": "c_first",
+   "group": "catch",
+   "name": "Первый улов",
+   "text": "Поднять что угодно из воды",
+   "coins": 10,
+   "need": {
+    "catches": 1
+   }
+  },
+  {
+   "id": "c_ten",
+   "group": "catch",
+   "name": "Без промаха",
+   "text": "10 попаданий гарпуном подряд",
+   "coins": 25,
+   "need": {
+    "stat:streak": 10
+   }
+  },
+  {
+   "id": "c_thirty",
+   "group": "catch",
+   "name": "Железный глаз",
+   "text": "30 попаданий гарпуном подряд",
+   "coins": 80,
+   "need": {
+    "stat:streak": 30
+   }
+  },
+  {
+   "id": "c_far",
+   "group": "catch",
+   "name": "На весь трос",
+   "text": "Попасть гарпуном с 85 метров",
+   "coins": 50,
+   "need": {
+    "record:shot_m": 85
+   }
+  },
+  {
+   "id": "c_fog",
+   "group": "catch",
+   "name": "На ощупь",
+   "text": "Поднять 10 вещей в густом тумане",
+   "coins": 40,
+   "need": {
+    "stat:in_fog": 10
+   }
+  },
+  {
+   "id": "c_heavy",
+   "group": "catch",
+   "name": "Пупок развяжется",
+   "text": "Поднять вещь тяжелее тонны",
+   "coins": 80,
+   "need": {
+    "stat:gun_kg": 1000
+   }
+  },
+  {
+   "id": "c_mint",
+   "group": "catch",
+   "name": "Муха не сидела",
+   "text": "Поднять 20 вещей в состоянии «как новая»",
+   "coins": 50,
+   "need": {
+    "stat:mint": 20
+   }
+  },
+  {
+   "id": "c_same",
+   "group": "catch",
+   "name": "Комплект",
+   "text": "Поднять три одинаковые вещи подряд",
+   "coins": 30,
+   "need": {
+    "stat:same": 3
+   }
+  },
+  {
+   "id": "c_night",
+   "group": "catch",
+   "name": "Ночная смена",
+   "text": "Поднять 25 вещей за одну ночь",
+   "coins": 60,
+   "need": {
+    "stat:best_night": 25
+   }
+  },
+  {
+   "id": "c_all",
+   "group": "catch",
+   "name": "Морской склад",
+   "text": "Собрать все 30 обломков и грузов",
+   "coins": 120,
+   "need": {
+    "kinds:cargo": 30
+   }
+  },
+  {
+   "id": "h_first",
+   "group": "hunt",
+   "name": "Кто там?",
+   "text": "Прогнать первое чудище",
+   "coins": 10,
+   "need": {
+    "beasts": 1
+   }
+  },
+  {
+   "id": "h_rifle",
+   "group": "hunt",
+   "name": "Есть разговор",
+   "text": "Прогнать чудище выстрелом из винтовки",
+   "coins": 25,
+   "need": {
+    "stat:rifle_kills": 1
+   }
+  },
+  {
+   "id": "h_one",
+   "group": "hunt",
+   "name": "Коротко и ясно",
+   "text": "Прогнать чудище одним выстрелом",
+   "coins": 30,
+   "need": {
+    "stat:one_shot": 1
+   }
+  },
+  {
+   "id": "h_far",
+   "group": "hunt",
+   "name": "Письмо по воздуху",
+   "text": "Попасть в чудище из винтовки с 60 метров",
+   "coins": 60,
+   "need": {
+    "stat:rifle_m": 60
+   }
+  },
+  {
+   "id": "h_back",
+   "group": "hunt",
+   "name": "Положи на место",
+   "text": "Дважды вернуть украденный улов",
+   "coins": 50,
+   "need": {
+    "stat:returned": 2
+   }
+  },
+  {
+   "id": "h_gun",
+   "group": "hunt",
+   "name": "По старинке",
+   "text": "Прогнать 10 чудищ гарпуном",
+   "coins": 40,
+   "need": {
+    "stat:gun_kills": 10
+   }
+  },
+  {
+   "id": "h_storm",
+   "group": "hunt",
+   "name": "Нашли время",
+   "text": "Прогнать в шторм 3 чудища",
+   "coins": 50,
+   "need": {
+    "stat:storm_kills": 3
+   }
+  },
+  {
+   "id": "h_day",
+   "group": "hunt",
+   "name": "Дневные соседи",
+   "text": "Прогнать все 5 дневных чудищ",
+   "coins": 80,
+   "need": {
+    "beasts:day": 5
+   }
+  },
+  {
+   "id": "h_night",
+   "group": "hunt",
+   "name": "Ночные соседи",
+   "text": "Прогнать все 10 ночных чудищ",
+   "coins": 150,
+   "need": {
+    "beasts:night": 10
+   }
+  },
+  {
+   "id": "h_many",
+   "group": "hunt",
+   "name": "Приёмные часы",
+   "text": "Прогнать 100 чудищ",
+   "coins": 100,
+   "need": {
+    "beasts": 100
+   }
+  },
+  {
+   "id": "f_first",
+   "group": "fish",
+   "name": "Клюёт!",
+   "text": "Поймать рыбу удочкой",
+   "coins": 10,
+   "need": {
+    "stat:rod_fish": 1
+   }
+  },
+  {
+   "id": "f_clean",
+   "group": "fish",
+   "name": "Мягкая рука",
+   "text": "Вытащить рыбу, ни разу не перетянув леску",
+   "coins": 25,
+   "need": {
+    "stat:clean": 1
+   }
+  },
+  {
+   "id": "f_clean2",
+   "group": "fish",
+   "name": "Как по маслу",
+   "text": "Вытащить так 15 рыб",
+   "coins": 60,
+   "need": {
+    "stat:clean": 15
+   }
+  },
+  {
+   "id": "f_night",
+   "group": "fish",
+   "name": "Не спится",
+   "text": "Поймать 10 рыб ночью",
+   "coins": 40,
+   "need": {
+    "stat:night_fish": 10
+   }
+  },
+  {
+   "id": "f_rain",
+   "group": "fish",
+   "name": "Мокрому дождь не страшен",
+   "text": "Поймать 10 рыб в дождь или шторм",
+   "coins": 40,
+   "need": {
+    "stat:rain_fish": 10
+   }
+  },
+  {
+   "id": "f_big",
+   "group": "fish",
+   "name": "Больше меня",
+   "text": "Поймать рыбу тяжелее 90 кг",
+   "coins": 70,
+   "need": {
+    "stat:fish_kg": 90
+   }
+  },
+  {
+   "id": "f_nets",
+   "group": "fish",
+   "name": "Полные сети",
+   "text": "Достать из сетей 150 рыб",
+   "coins": 60,
+   "need": {
+    "stat:net_fish": 150
+   }
+  },
+  {
+   "id": "f_crane",
+   "group": "fish",
+   "name": "Пусть работает железо",
+   "text": "Поднять краном 40 вещей",
+   "coins": 60,
+   "need": {
+    "stat:crane_finds": 40
+   }
+  },
+  {
+   "id": "f_half",
+   "group": "fish",
+   "name": "Рыбный день",
+   "text": "Поймать 12 видов рыбы",
+   "coins": 50,
+   "need": {
+    "kinds:fish": 12
+   }
+  },
+  {
+   "id": "f_all",
+   "group": "fish",
+   "name": "Весь аквариум",
+   "text": "Поймать все 25 видов рыбы",
+   "coins": 130,
+   "need": {
+    "kinds:fish": 25
+   }
+  },
+  {
+   "id": "l_first",
+   "group": "light",
+   "name": "Уже лучше",
+   "text": "Поставить первое улучшение на верстаке",
+   "coins": 10,
+   "need": {
+    "bought": 1
+   }
+  },
+  {
+   "id": "l_lever",
+   "group": "light",
+   "name": "Щёлк, щёлк",
+   "text": "Перевести рычаг лампы 50 раз",
+   "coins": 25,
+   "need": {
+    "stat:lever": 50
+   }
+  },
+  {
+   "id": "l_climb",
+   "group": "light",
+   "name": "Ноги гудят",
+   "text": "Пройти по лестнице километр вверх",
+   "coins": 60,
+   "need": {
+    "stat:climb": 1000
+   }
+  },
+  {
+   "id": "l_hoist",
+   "group": "light",
+   "name": "С ветерком",
+   "text": "Прокатиться в клети подъёмника",
+   "coins": 20,
+   "need": {
+    "stat:rides": 1
+   }
+  },
+  {
+   "id": "l_storm",
+   "group": "light",
+   "name": "Свежий воздух",
+   "text": "Простоять в шторм на галерее 5 минут",
+   "coins": 50,
+   "need": {
+    "stat:storm_sec": 300
+   }
+  },
+  {
+   "id": "l_look",
+   "group": "light",
+   "name": "На свой вкус",
+   "text": "Сменить отделку пяти вещей",
+   "coins": 40,
+   "need": {
+    "looks": 5
+   }
+  },
+  {
+   "id": "l_home",
+   "group": "light",
+   "name": "Обжился",
+   "text": "Собрать 30 отделок и вещей для уюта",
+   "coins": 100,
+   "need": {
+    "looks": 30
+   }
+  },
+  {
+   "id": "l_gun",
+   "group": "light",
+   "name": "Гарпун как надо",
+   "text": "Поставить все 25 улучшений гарпуна",
+   "coins": 100,
+   "need": {
+    "branch:harpoon": 25
+   }
+  },
+  {
+   "id": "l_tower",
+   "group": "light",
+   "name": "Маяк видно",
+   "text": "Поставить все 30 улучшений маяка",
+   "coins": 120,
+   "need": {
+    "branch:light": 30
+   }
+  },
+  {
+   "id": "l_all",
+   "group": "light",
+   "name": "Больше некуда",
+   "text": "Поставить все 85 улучшений",
+   "coins": 200,
+   "need": {
+    "bought": 85
+   }
+  },
+  {
+   "id": "w_first",
+   "group": "watch",
+   "name": "Вахту принял",
+   "text": "Отстоять первую вахту",
+   "coins": 15,
+   "need": {
+    "watches": 1
+   }
+  },
+  {
+   "id": "w_seven",
+   "group": "watch",
+   "name": "Семь дней",
+   "text": "Отстоять 7 вахт",
+   "coins": 30,
+   "need": {
+    "watches": 7
+   }
+  },
+  {
+   "id": "w_thirty",
+   "group": "watch",
+   "name": "Втянулся",
+   "text": "Отстоять 30 вахт",
+   "coins": 80,
+   "need": {
+    "watches": 30
+   }
+  },
+  {
+   "id": "w_hundred",
+   "group": "watch",
+   "name": "Сто закатов",
+   "text": "Отстоять 100 вахт",
+   "coins": 200,
+   "need": {
+    "watches": 100
+   }
+  },
+  {
+   "id": "w_quick",
+   "group": "watch",
+   "name": "Минута в минуту",
+   "text": "Нажать кнопку в первую минуту после звонка",
+   "coins": 25,
+   "need": {
+    "stat:watch_quick": 1
+   }
+  },
+  {
+   "id": "w_late",
+   "group": "watch",
+   "name": "Чуть не проспал",
+   "text": "Нажать кнопку перед самым закатом",
+   "coins": 30,
+   "need": {
+    "stat:watch_late": 1
+   }
+  },
+  {
+   "id": "w_storm",
+   "group": "watch",
+   "name": "Служба есть служба",
+   "text": "Отстоять вахту в шторм",
+   "coins": 40,
+   "need": {
+    "stat:watch_storm": 1
+   }
+  },
+  {
+   "id": "w_all",
+   "group": "watch",
+   "name": "В любую погоду",
+   "text": "Отстоять вахты при семи видах погоды",
+   "coins": 90,
+   "need": {
+    "set:watch_in": 7
+   }
+  },
+  {
+   "id": "w_light",
+   "group": "watch",
+   "name": "Свет не гасить",
+   "text": "Всю ночь держать полный луч",
+   "coins": 40,
+   "need": {
+    "stat:full_night": 1
+   }
+  },
+  {
+   "id": "w_dark",
+   "group": "watch",
+   "name": "Экономия",
+   "text": "Провести всю ночь без лампы",
+   "coins": 40,
+   "need": {
+    "stat:dark_night": 1
+   }
+  }
+ ]
+}

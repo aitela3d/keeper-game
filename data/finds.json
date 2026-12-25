@@ -1,0 +1,1665 @@
+{
+ "slots": [
+  {
+   "id": "h_drive",
+   "name": "Гарпун: привод"
+  },
+  {
+   "id": "h_head",
+   "name": "Гарпун: наконечник"
+  },
+  {
+   "id": "r_main",
+   "name": "Винтовка: ствол"
+  },
+  {
+   "id": "r_grip",
+   "name": "Винтовка: приклад и магазин"
+  }
+ ],
+ "finds": [
+  {
+   "id": "barrel",
+   "name": "Железная бочка",
+   "g": "f",
+   "model": "barrel_03",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 22,
+   "kg": [
+    18,
+    95
+   ],
+   "scrap": 9,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.12,
+   "lie": true
+  },
+  {
+   "id": "cask",
+   "name": "Дубовый бочонок",
+   "g": "m",
+   "model": "wine_barrel_01",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 16,
+   "kg": [
+    24,
+    110
+   ],
+   "scrap": 10,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.1,
+   "lie": true,
+   "wood": true
+  },
+  {
+   "id": "lifebuoy",
+   "name": "Спасательный круг",
+   "g": "m",
+   "model": "lifebuoy",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 15,
+   "kg": [
+    2.1,
+    4.8
+   ],
+   "scrap": 7,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.02,
+   "scale": 1.25,
+   "wood": true
+  },
+  {
+   "id": "crate",
+   "name": "Дощатый ящик",
+   "g": "m",
+   "model": "wooden_crate_01",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 18,
+   "kg": [
+    12,
+    60
+   ],
+   "scrap": 8,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.02,
+   "scale": 1.25,
+   "wood": true
+  },
+  {
+   "id": "suitcase",
+   "name": "Чужой чемодан",
+   "g": "m",
+   "model": "vintage_suitcase",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 10,
+   "kg": [
+    4,
+    19
+   ],
+   "scrap": 12,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.12,
+   "flat": true,
+   "wood": true
+  },
+  {
+   "id": "canister",
+   "name": "Красная канистра",
+   "g": "f",
+   "model": "metal_jerrycan",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 12,
+   "kg": [
+    4,
+    24
+   ],
+   "scrap": 9,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.07,
+   "flat": true
+  },
+  {
+   "id": "buoy",
+   "name": "Сорванный буй",
+   "g": "m",
+   "model": "ocean_buoy",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 7,
+   "kg": [
+    160,
+    340
+   ],
+   "scrap": 24,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.55,
+   "sway": 1.6,
+   "after": 2
+  },
+  {
+   "id": "lantern",
+   "name": "Керосиновый фонарь",
+   "g": "m",
+   "model": "Lantern_01",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 7,
+   "kg": [
+    1.4,
+    3.6
+   ],
+   "scrap": 14,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true
+  },
+  {
+   "id": "radio",
+   "name": "Корабельная рация",
+   "g": "f",
+   "model": "vintage_radio_transceiver",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 4,
+   "kg": [
+    11,
+    23
+   ],
+   "scrap": 24,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "after": 5
+  },
+  {
+   "id": "duck",
+   "name": "Резиновая уточка",
+   "g": "f",
+   "model": "rubber_duck_toy",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 0,
+   "weight": 3,
+   "kg": [
+    0.3,
+    1.9
+   ],
+   "scrap": 18,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "float": 0.16,
+   "wood": true,
+   "after": 1
+  },
+  {
+   "id": "bucket", "raft": true,
+   "name": "Деревянное ведро",
+   "g": "n",
+   "model": "wooden_bucket_01",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 1,
+   "weight": 15,
+   "kg": [
+    1.5,
+    6
+   ],
+   "scrap": 12,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true,
+   "after": 8
+  },
+  {
+   "id": "tyre", "float": 0.03, "flat": true,
+   "name": "Старая шина",
+   "g": "f",
+   "model": "old_tyre",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 1,
+   "weight": 14,
+   "kg": [
+    9,
+    42
+   ],
+   "scrap": 14,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true,
+   "after": 8
+  },
+  {
+   "id": "toolbox", "raft": true,
+   "name": "Ящик с инструментом",
+   "g": "m",
+   "model": "metal_toolbox",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 1,
+   "weight": 12,
+   "kg": [
+    6,
+    28
+   ],
+   "scrap": 16,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 9
+  },
+  {
+   "id": "gas", "float": 0.06, "lie": true,
+   "name": "Газовый баллон",
+   "g": "m",
+   "model": "small_lpg_tank",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 1,
+   "weight": 12,
+   "kg": [
+    10,
+    38
+   ],
+   "scrap": 15,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 8
+  },
+  {
+   "id": "stool", "raft": true,
+   "name": "Табурет",
+   "g": "m",
+   "model": "wooden_stool_01",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 1,
+   "weight": 9,
+   "kg": [
+    3,
+    9
+   ],
+   "scrap": 16,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true,
+   "after": 11
+  },
+  {
+   "id": "army_crate", "float": 0.02,
+   "name": "Армейский ящик",
+   "g": "m",
+   "model": "old_military_crate",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 2,
+   "weight": 14,
+   "kg": [
+    20,
+    85
+   ],
+   "scrap": 22,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true,
+   "after": 11
+  },
+  {
+   "id": "clock", "raft": true, "scale": 1.4,
+   "name": "Каминные часы",
+   "g": "p",
+   "model": "mantel_clock_01",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 2,
+   "weight": 6,
+   "kg": [
+    2,
+    7
+   ],
+   "scrap": 37,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true,
+   "after": 14
+  },
+  {
+   "id": "marker", "float": 0.25, "sway": 1.4,
+   "name": "Навигационный знак",
+   "g": "m",
+   "model": "lateral_sea_marker",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 2,
+   "weight": 10,
+   "kg": [
+    30,
+    120
+   ],
+   "scrap": 24,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 12
+  },
+  {
+   "id": "chair", "raft": true,
+   "name": "Капитанское кресло",
+   "g": "n",
+   "model": "chair",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 2,
+   "weight": 11,
+   "kg": [
+    8,
+    26
+   ],
+   "scrap": 22,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true,
+   "after": 13
+  },
+  {
+   "id": "camera", "raft": true, "scale": 1.4,
+   "name": "Плёночный фотоаппарат",
+   "g": "m",
+   "model": "camera",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 2,
+   "weight": 5,
+   "kg": [
+    0.6,
+    1.6
+   ],
+   "scrap": 40,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 16
+  },
+  {
+   "id": "tv", "raft": true,
+   "name": "Старый телевизор",
+   "g": "m",
+   "model": "tv",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 3,
+   "weight": 13,
+   "kg": [
+    12,
+    34
+   ],
+   "scrap": 32,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true
+  },
+  {
+   "id": "chest", "float": 0.02,
+   "name": "Морской сундук",
+   "g": "m",
+   "model": "treasure_chest",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 3,
+   "weight": 9,
+   "kg": [
+    25,
+    140
+   ],
+   "scrap": 42,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true
+  },
+  {
+   "id": "helm", "raft": true, "pose": [-72, 0, 0],
+   "name": "Штурвал",
+   "g": "m",
+   "model": "helm",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 3,
+   "weight": 8,
+   "kg": [
+    18,
+    60
+   ],
+   "scrap": 42,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true
+  },
+  {
+   "id": "bell", "raft": true, "scale": 1.3,
+   "name": "Корабельная рында",
+   "g": "f",
+   "model": "bell",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 3,
+   "weight": 5,
+   "kg": [
+    8,
+    45
+   ],
+   "scrap": 61,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "anchor", "raft": true, "pose": [90, 0, 51],
+   "name": "Адмиралтейский якорь",
+   "g": "m",
+   "model": "anchor",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 4,
+   "weight": 11,
+   "kg": [
+    180,
+    900
+   ],
+   "scrap": 58,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "helmet", "raft": true, "scale": 1.25,
+   "name": "Водолазный шлем",
+   "g": "m",
+   "model": "helmet",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 4,
+   "weight": 5,
+   "kg": [
+    14,
+    28
+   ],
+   "scrap": 86,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "propeller", "raft": true, "pose": [90, 0, 0], "scale": 0.85,
+   "name": "Гребной винт",
+   "g": "m",
+   "model": "propeller",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 4,
+   "weight": 10,
+   "kg": [
+    220,
+    1100
+   ],
+   "scrap": 58,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "mine", "float": -0.05, "sway": 1.5,
+   "name": "Морская мина",
+   "g": "f",
+   "model": "mine",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 5,
+   "weight": 8,
+   "kg": [
+    180,
+    480
+   ],
+   "scrap": 99,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "engine", "raft": true,
+   "name": "Судовой двигатель",
+   "g": "m",
+   "model": "engine",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 5,
+   "weight": 9,
+   "kg": [
+    600,
+    2100
+   ],
+   "scrap": 92,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "boat", "float": -0.16, "sway": 1.3,
+   "name": "Спасательная шлюпка",
+   "g": "f",
+   "model": "boat",
+   "group": "cargo",
+   "src": "drift",
+   "tier": 6,
+   "weight": 9,
+   "kg": [
+    500,
+    3200
+   ],
+   "scrap": 135,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "wood": true
+  },
+  {
+   "id": "p_spring_s",
+   "name": "Короткая пружина",
+   "g": "f",
+   "model": "p_spring_s",
+   "group": "parts",
+   "src": "drift",
+   "tier": 1,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 24,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_drive",
+   "mods": {
+    "reload": 0.7,
+    "range": 0.88
+   },
+   "text": "Заряжается быстрее, но бьёт ближе",
+   "after": 8
+  },
+  {
+   "id": "p_spring_l",
+   "name": "Длинная пружина",
+   "g": "f",
+   "model": "p_spring_l",
+   "group": "parts",
+   "src": "drift",
+   "tier": 1,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 24,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_drive",
+   "mods": {
+    "range": 1.15,
+    "reload": 1.25
+   },
+   "text": "Бьёт дальше, но заряжается дольше",
+   "after": 10
+  },
+  {
+   "id": "p_claw",
+   "name": "Широкая лапа",
+   "g": "f",
+   "model": "p_claw",
+   "group": "parts",
+   "src": "drift",
+   "tier": 1,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 24,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_head",
+   "mods": {
+    "item_radius": 1.35,
+    "damage": 0.8
+   },
+   "text": "Цепляет шире, ранит слабее",
+   "after": 11
+  },
+  {
+   "id": "p_piston",
+   "name": "Тяжёлый поршень",
+   "g": "m",
+   "model": "p_piston",
+   "group": "parts",
+   "src": "drift",
+   "tier": 2,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 35,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_drive",
+   "mods": {
+    "speed": 1.35,
+    "reel_factor": 1.1
+   },
+   "text": "Гарпун летит быстрее, лебёдка медленнее",
+   "after": 14
+  },
+  {
+   "id": "p_edge",
+   "name": "Гранёное жало",
+   "g": "n",
+   "model": "p_edge",
+   "group": "parts",
+   "src": "drift",
+   "tier": 2,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 35,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_head",
+   "mods": {
+    "damage": 1.3,
+    "item_radius": 0.8
+   },
+   "text": "Ранит сильнее, цепляет уже",
+   "after": 16
+  },
+  {
+   "id": "p_striker",
+   "name": "Облегчённый боёк",
+   "g": "m",
+   "model": "p_striker",
+   "group": "parts",
+   "src": "drift",
+   "tier": 2,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 35,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "r_main",
+   "mods": {
+    "r_cycle": 0.85,
+    "r_damage": 0.9
+   },
+   "text": "Стреляет чаще, но слабее",
+   "needs": "rifle.barrel",
+   "after": 15
+  },
+  {
+   "id": "p_drum",
+   "name": "Лёгкий барабан",
+   "g": "m",
+   "model": "p_drum",
+   "group": "parts",
+   "src": "drift",
+   "tier": 3,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 51,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_drive",
+   "mods": {
+    "reel_factor": 0.85,
+    "reel_kg_scale": 0.7
+   },
+   "text": "Лёгкое поднимает быстрее, тяжёлое медленнее"
+  },
+  {
+   "id": "p_choke",
+   "name": "Длинный дульный насадок",
+   "g": "m",
+   "model": "p_choke",
+   "group": "parts",
+   "src": "drift",
+   "tier": 3,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 51,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "r_main",
+   "mods": {
+    "r_damage": 1.2,
+    "r_cycle": 1.15
+   },
+   "text": "Сильнее, но реже",
+   "needs": "rifle.barrel"
+  },
+  {
+   "id": "p_strap",
+   "name": "Ремень смотрителя",
+   "g": "m",
+   "model": "p_strap",
+   "group": "parts",
+   "src": "drift",
+   "tier": 3,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 51,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "r_grip",
+   "mods": {
+    "r_sway": 0.7,
+    "r_cycle": 1.1
+   },
+   "text": "Держит ровнее, но стреляет чуть реже",
+   "needs": "rifle.barrel"
+  },
+  {
+   "id": "p_magnet",
+   "name": "Магнитный наконечник",
+   "g": "m",
+   "model": "p_magnet",
+   "group": "parts",
+   "src": "drift",
+   "tier": 4,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 77,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_head",
+   "mods": {
+    "item_radius": 1.2,
+    "range": 0.92
+   },
+   "text": "Цепляет шире, но летит не так далеко"
+  },
+  {
+   "id": "p_feeder",
+   "name": "Тугая пружина подавателя",
+   "g": "f",
+   "model": "p_feeder",
+   "group": "parts",
+   "src": "drift",
+   "tier": 4,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 77,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "r_grip",
+   "mods": {
+    "r_reload": 0.75,
+    "r_rounds": 0.8
+   },
+   "text": "Быстрее перезарядка, меньше патронов",
+   "needs": "rifle.barrel"
+  },
+  {
+   "id": "p_brake",
+   "name": "Дульный тормоз",
+   "g": "m",
+   "model": "p_brake",
+   "group": "parts",
+   "src": "drift",
+   "tier": 4,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 77,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "r_main",
+   "mods": {
+    "r_kick": 0.5,
+    "r_damage": 0.95
+   },
+   "text": "Отдача вдвое меньше, урон чуть слабее",
+   "needs": "rifle.barrel"
+  },
+  {
+   "id": "p_bone",
+   "name": "Костяной гарпун",
+   "g": "m",
+   "model": "p_bone",
+   "group": "parts",
+   "src": "drift",
+   "tier": 5,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 106,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "h_head",
+   "mods": {
+    "damage": 1.45,
+    "back": 1.3
+   },
+   "text": "Ранит намного сильнее, возвращается медленнее"
+  },
+  {
+   "id": "p_weight",
+   "name": "Латунный противовес",
+   "g": "m",
+   "model": "p_weight",
+   "group": "parts",
+   "src": "drift",
+   "tier": 5,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 106,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "r_grip",
+   "mods": {
+    "r_sway": 0.55,
+    "r_reload": 1.2
+   },
+   "text": "Прицел качается почти вдвое меньше, перезарядка дольше",
+   "needs": "rifle.barrel"
+  },
+  {
+   "id": "p_twin",
+   "name": "Сдвоенная обойма",
+   "g": "f",
+   "model": "p_twin",
+   "group": "parts",
+   "src": "drift",
+   "tier": 5,
+   "weight": 3.2,
+   "kg": [
+    0.4,
+    6
+   ],
+   "scrap": 106,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "raft": true,
+   "slot": "r_grip",
+   "mods": {
+    "r_rounds": 1.5,
+    "r_reload": 1.35
+   },
+   "text": "Больше патронов, дольше перезарядка",
+   "needs": "rifle.barrel"
+  },
+  {
+   "id": "herring",
+   "name": "Сельдь",
+   "g": "f",
+   "model": "herring", "long": 0.42,
+   "group": "fish",
+   "src": "rod",
+   "tier": 0,
+   "weight": 22,
+   "kg": [
+    0.2,
+    0.7
+   ],
+   "scrap": 60,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "mackerel",
+   "name": "Скумбрия",
+   "g": "f",
+   "model": "mackerel", "long": 0.6,
+   "group": "fish",
+   "src": "rod",
+   "tier": 0,
+   "weight": 20,
+   "kg": [
+    0.3,
+    1.6
+   ],
+   "scrap": 68,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "cod",
+   "name": "Треска",
+   "g": "f",
+   "model": "cod", "long": 1.15,
+   "group": "fish",
+   "src": "rod",
+   "tier": 0,
+   "weight": 16,
+   "kg": [
+    2,
+    14
+   ],
+   "scrap": 88,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "flounder",
+   "name": "Камбала",
+   "g": "f",
+   "model": "flounder", "long": 0.58, "tilt": true,
+   "group": "fish",
+   "src": "rod",
+   "tier": 0,
+   "weight": 12,
+   "kg": [
+    0.4,
+    3
+   ],
+   "scrap": 80,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 5
+  },
+  {
+   "id": "bass",
+   "name": "Морской окунь",
+   "g": "m",
+   "model": "bass", "long": 0.68,
+   "group": "fish",
+   "src": "rod",
+   "tier": 0,
+   "weight": 9,
+   "kg": [
+    0.6,
+    5
+   ],
+   "scrap": 100,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 8
+  },
+  {
+   "id": "haddock",
+   "name": "Пикша",
+   "g": "f",
+   "model": "haddock", "long": 0.95,
+   "group": "fish",
+   "src": "rod",
+   "tier": 1,
+   "weight": 14,
+   "kg": [
+    1,
+    8
+   ],
+   "scrap": 101,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 8
+  },
+  {
+   "id": "garfish",
+   "name": "Сарган",
+   "g": "m",
+   "model": "garfish", "long": 0.95,
+   "group": "fish",
+   "src": "rod",
+   "tier": 1,
+   "weight": 11,
+   "kg": [
+    0.4,
+    1.4
+   ],
+   "scrap": 112,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 9
+  },
+  {
+   "id": "crab",
+   "name": "Каменный краб",
+   "g": "m",
+   "model": "crab", "long": 0.46,
+   "group": "fish",
+   "src": "rod",
+   "tier": 1,
+   "weight": 10,
+   "kg": [
+    0.5,
+    4
+   ],
+   "scrap": 118,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 11
+  },
+  {
+   "id": "eel",
+   "name": "Морской угорь",
+   "g": "m",
+   "model": "eel", "long": 2.1,
+   "group": "fish",
+   "src": "rod",
+   "tier": 1,
+   "weight": 7,
+   "kg": [
+    3,
+    40
+   ],
+   "scrap": 146,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 12
+  },
+  {
+   "id": "lumpfish",
+   "name": "Пинагор",
+   "g": "m",
+   "model": "lumpfish", "long": 0.62,
+   "group": "fish",
+   "src": "rod",
+   "tier": 2,
+   "weight": 12,
+   "kg": [
+    1,
+    6
+   ],
+   "scrap": 140,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 11
+  },
+  {
+   "id": "wolffish",
+   "name": "Зубатка",
+   "g": "f",
+   "model": "wolffish", "long": 1.45,
+   "group": "fish",
+   "src": "rod",
+   "tier": 2,
+   "weight": 10,
+   "kg": [
+    4,
+    24
+   ],
+   "scrap": 164,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 13
+  },
+  {
+   "id": "squid",
+   "name": "Кальмар",
+   "g": "m",
+   "model": "squid", "long": 1.5,
+   "group": "fish",
+   "src": "rod",
+   "tier": 2,
+   "weight": 11,
+   "kg": [
+    0.5,
+    12
+   ],
+   "scrap": 156,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 14
+  },
+  {
+   "id": "ray",
+   "name": "Скат",
+   "g": "m",
+   "model": "ray", "long": 2.0, "tilt": true,
+   "group": "fish",
+   "src": "rod",
+   "tier": 2,
+   "weight": 6,
+   "kg": [
+    4,
+    60
+   ],
+   "scrap": 218,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ],
+   "after": 16
+  },
+  {
+   "id": "halibut",
+   "name": "Палтус",
+   "g": "m",
+   "model": "halibut", "long": 2.6, "tilt": true,
+   "group": "fish",
+   "src": "rod",
+   "tier": 3,
+   "weight": 9,
+   "kg": [
+    15,
+    180
+   ],
+   "scrap": 244,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "ling",
+   "name": "Мольва",
+   "g": "f",
+   "model": "ling", "long": 1.9,
+   "group": "fish",
+   "src": "rod",
+   "tier": 3,
+   "weight": 12,
+   "kg": [
+    5,
+    40
+   ],
+   "scrap": 191,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "monkfish",
+   "name": "Морской чёрт",
+   "g": "m",
+   "model": "monkfish", "long": 1.6, "tilt": true,
+   "group": "fish",
+   "src": "rod",
+   "tier": 3,
+   "weight": 7,
+   "kg": [
+    4,
+    50
+   ],
+   "scrap": 265,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "octopus",
+   "name": "Осьминог",
+   "g": "m",
+   "model": "octopus", "long": 2.2,
+   "group": "fish",
+   "src": "rod",
+   "tier": 3,
+   "weight": 9,
+   "kg": [
+    3,
+    40
+   ],
+   "scrap": 223,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "sturgeon",
+   "name": "Осётр",
+   "g": "m",
+   "model": "sturgeon", "long": 3.2,
+   "group": "fish",
+   "src": "rod",
+   "tier": 4,
+   "weight": 8,
+   "kg": [
+    20,
+    250
+   ],
+   "scrap": 355,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "chimaera",
+   "name": "Химера",
+   "g": "f",
+   "model": "chimaera", "long": 1.25,
+   "group": "fish",
+   "src": "rod",
+   "tier": 4,
+   "weight": 11,
+   "kg": [
+    1,
+    9
+   ],
+   "scrap": 266,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "grenadier",
+   "name": "Макрурус",
+   "g": "m",
+   "model": "grenadier", "long": 1.25,
+   "group": "fish",
+   "src": "rod",
+   "tier": 4,
+   "weight": 12,
+   "kg": [
+    1,
+    12
+   ],
+   "scrap": 252,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "tuna",
+   "name": "Тунец",
+   "g": "m",
+   "model": "tuna", "long": 2.9,
+   "group": "fish",
+   "src": "rod",
+   "tier": 4,
+   "weight": 6,
+   "kg": [
+    60,
+    400
+   ],
+   "scrap": 444,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "opah",
+   "name": "Опах",
+   "g": "m",
+   "model": "opah", "long": 1.75,
+   "group": "fish",
+   "src": "rod",
+   "tier": 5,
+   "weight": 9,
+   "kg": [
+    30,
+    150
+   ],
+   "scrap": 376,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "swordfish",
+   "name": "Меч-рыба",
+   "g": "f",
+   "model": "swordfish", "long": 4.0,
+   "group": "fish",
+   "src": "rod",
+   "tier": 5,
+   "weight": 6,
+   "kg": [
+    50,
+    390
+   ],
+   "scrap": 526,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "sunfish",
+   "name": "Луна-рыба",
+   "g": "f",
+   "model": "sunfish", "long": 2.3,
+   "group": "fish",
+   "src": "rod",
+   "tier": 6,
+   "weight": 7,
+   "kg": [
+    80,
+    400
+   ],
+   "scrap": 519,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  },
+  {
+   "id": "oarfish",
+   "name": "Ремень-рыба",
+   "g": "f",
+   "model": "oarfish", "long": 6.5,
+   "group": "fish",
+   "src": "rod",
+   "tier": 6,
+   "weight": 5,
+   "kg": [
+    20,
+    180
+   ],
+   "scrap": 708,
+   "time": [
+    "dawn",
+    "day",
+    "dusk",
+    "night"
+   ]
+  }
+ ]
+}

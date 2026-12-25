@@ -1,0 +1,1357 @@
+{
+ "about": "Отделка за монеты, силы не даёт. on: где менять материалы (корень, узлы). map: материал модели на материал отделки, :z волокно вдоль, :i в комнате. skin: узлы из walls.glb и home.glb. view: камера верстака.",
+ "groups": [
+  {
+   "id": "tower",
+   "name": "Маяк",
+   "slots": [
+    {
+     "id": "walls",
+     "name": "Стены",
+     "base": "Тёсаный камень",
+     "view": {
+      "pos": [
+       -13.5,
+       13.5,
+       9.5
+      ],
+      "look": [
+       0,
+       15.6,
+       0
+      ],
+      "fov": 58
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "brick",
+       "name": "Старый кирпич",
+       "price": 510,
+       "skin": "tower_shell",
+       "map": {
+        "brick_old": "brick_old"
+       }
+      },
+      {
+       "id": "brickdark",
+       "name": "Обожжённый кирпич",
+       "price": 510,
+       "skin": "tower_shell",
+       "map": {
+        "brick_old": "brick_dark"
+       }
+      },
+      {
+       "id": "shingle",
+       "name": "Серая дранка",
+       "price": 435,
+       "skin": "tower_shell",
+       "map": {
+        "brick_old": "shingle"
+       }
+      },
+      {
+       "id": "copper",
+       "name": "Листовая медь",
+       "price": 675,
+       "skin": "tower_sheets",
+       "map": {
+        "sheet": "sheet_brown"
+       }
+      },
+      {
+       "id": "patina",
+       "name": "Позеленевшая медь",
+       "price": 675,
+       "skin": "tower_sheets",
+       "map": {
+        "sheet": "sheet_copper"
+       }
+      },
+      {
+       "id": "tar",
+       "name": "Просмолённая доска",
+       "price": 450,
+       "skin": "tower_boards",
+       "map": {
+        "boards": "boards_tar"
+       }
+      },
+      {
+       "id": "grey",
+       "name": "Выбеленная доска",
+       "price": 450,
+       "skin": "tower_boards",
+       "map": {
+        "boards": "boards_grey"
+       }
+      }
+     ]
+    },
+    {
+     "id": "dome",
+     "name": "Купол",
+     "base": "Старая медь",
+     "view": {
+      "pos": [
+       -7.0,
+       30.6,
+       6.2
+      ],
+      "look": [
+       0,
+       28.7,
+       0
+      ],
+      "fov": 40
+     },
+     "on": [
+      [
+       "station",
+       [
+        "lantern"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "brown",
+       "name": "Тёмная медь",
+       "price": 285,
+       "map": {
+        "copper": "finecopper"
+       }
+      },
+      {
+       "id": "lead",
+       "name": "Свинец",
+       "price": 240,
+       "map": {
+        "copper": "lead"
+       }
+      },
+      {
+       "id": "zinc",
+       "name": "Оцинкованный лист",
+       "price": 210,
+       "map": {
+        "copper": "zinc"
+       }
+      },
+      {
+       "id": "bronze",
+       "name": "Бронза",
+       "price": 330,
+       "map": {
+        "copper": "finebronze"
+       }
+      }
+     ]
+    },
+    {
+     "id": "frames",
+     "name": "Рамы фонаря",
+     "base": "Чёрная краска",
+     "view": {
+      "pos": [
+       -6.2,
+       27.6,
+       6.4
+      ],
+      "look": [
+       0,
+       27.0,
+       0
+      ],
+      "fov": 42
+     },
+     "on": [
+      [
+       "station",
+       [
+        "lantern",
+        "lens"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "blued",
+       "name": "Воронёная сталь",
+       "price": 180,
+       "map": {
+        "blackpaint": "blued"
+       }
+      },
+      {
+       "id": "brass",
+       "name": "Латунь",
+       "price": 270,
+       "map": {
+        "blackpaint": "finebrass"
+       }
+      },
+      {
+       "id": "copper",
+       "name": "Медь",
+       "price": 270,
+       "map": {
+        "blackpaint": "finecopper",
+        "brass": "finecopper"
+       }
+      },
+      {
+       "id": "zinc",
+       "name": "Оцинковка",
+       "price": 165,
+       "map": {
+        "blackpaint": "zinc"
+       }
+      }
+     ]
+    },
+    {
+     "id": "rails",
+     "name": "Перила",
+     "base": "Чёрная краска",
+     "view": {
+      "pos": [
+       -4.6,
+       26.1,
+       3.6
+      ],
+      "look": [
+       -1.6,
+       24.9,
+       -2.8
+      ],
+      "fov": 56
+     },
+     "on": [
+      [
+       "station",
+       [
+        "gallery_rail",
+        "deck_rail"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "iron",
+       "name": "Кованое железо",
+       "price": 180,
+       "map": {
+        "blackpaint": "stoveiron",
+        "rust": "stoveiron"
+       }
+      },
+      {
+       "id": "zinc",
+       "name": "Оцинковка",
+       "price": 195,
+       "map": {
+        "blackpaint": "zinc",
+        "rust": "zinc"
+       }
+      },
+      {
+       "id": "copper",
+       "name": "Медь",
+       "price": 315,
+       "map": {
+        "blackpaint": "finecopper",
+        "rust": "finecopper"
+       }
+      },
+      {
+       "id": "brass",
+       "name": "Латунь",
+       "price": 330,
+       "map": {
+        "blackpaint": "finebrass",
+        "rust": "finebrass"
+       }
+      }
+     ]
+    },
+    {
+     "id": "doors",
+     "name": "Двери",
+     "base": "Старая доска",
+     "view": {
+      "pos": [
+       -1.05,
+       9.7,
+       0.45
+      ],
+      "look": [
+       0.05,
+       9.15,
+       -2.4
+      ],
+      "fov": 56
+     },
+     "on": [
+      [
+       "station",
+       [
+        "door_shop",
+        "door_card",
+        "tower_frames"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "oak",
+       "name": "Дуб",
+       "price": 150,
+       "map": {
+        "planks": "panel_oak",
+        "casepaint": "panel_oak"
+       }
+      },
+      {
+       "id": "walnut",
+       "name": "Орех",
+       "price": 165,
+       "map": {
+        "planks": "panel_walnut",
+        "casepaint": "panel_walnut"
+       }
+      },
+      {
+       "id": "tar",
+       "name": "Морёный дуб",
+       "price": 165,
+       "map": {
+        "planks": "panel_black",
+        "casepaint": "panel_black"
+       }
+      },
+      {
+       "id": "copper",
+       "name": "Обитые медью",
+       "price": 240,
+       "map": {
+        "planks": "finecopper",
+        "casepaint": "finecopper"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guns",
+   "name": "Гарпун и винтовка",
+   "slots": [
+    {
+     "id": "harpoon",
+     "name": "Гарпун",
+     "base": "Чёрная краска",
+     "view": {
+      "pos": [
+       1.55,
+       0.75,
+       1.15
+      ],
+      "look": [
+       0,
+       0.0,
+       -0.25
+      ],
+      "fov": 54,
+      "gun": true
+     },
+     "on": [
+      [
+       "harpoon",
+       [
+        "*"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "blued",
+       "name": "Воронёная сталь",
+       "price": 270,
+       "map": {
+        "blackpaint": "blued",
+        "iron": "blued",
+        "drumrust": "blued",
+        "casepaint": "blued"
+       }
+      },
+      {
+       "id": "worn",
+       "name": "Потёртая сталь",
+       "price": 210,
+       "map": {
+        "blackpaint": "wornsteel",
+        "iron": "wornsteel",
+        "drumrust": "wornsteel",
+        "casepaint": "wornsteel"
+       }
+      },
+      {
+       "id": "brass",
+       "name": "Латунь",
+       "price": 390,
+       "map": {
+        "blackpaint": "finebrass",
+        "iron": "blued",
+        "drumrust": "finebrass",
+        "casepaint": "finebrass",
+        "brass": "blued"
+       }
+      },
+      {
+       "id": "bronze",
+       "name": "Бронза",
+       "price": 360,
+       "map": {
+        "blackpaint": "finebronze",
+        "iron": "blued",
+        "drumrust": "finebronze",
+        "casepaint": "finebronze"
+       }
+      },
+      {
+       "id": "copper",
+       "name": "Медь",
+       "price": 360,
+       "map": {
+        "blackpaint": "finecopper",
+        "iron": "blued",
+        "drumrust": "finecopper",
+        "casepaint": "finecopper"
+       }
+      }
+     ]
+    },
+    {
+     "id": "rifle",
+     "name": "Сталь винтовки",
+     "base": "Чёрная краска",
+     "view": {
+      "pos": [
+       -0.55,
+       0.85,
+       0.75
+      ],
+      "look": [
+       0.0,
+       0.62,
+       0.15
+      ],
+      "fov": 54,
+      "rack": true
+     },
+     "on": [
+      [
+       "rifle",
+       [
+        "barrel_*",
+        "bolt_*",
+        "magazine_*",
+        "receiver",
+        "sight_*"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "blued",
+       "name": "Воронение",
+       "price": 195,
+       "map": {
+        "blackpaint": "blued",
+        "iron": "blued",
+        "gpudark": "blued"
+       }
+      },
+      {
+       "id": "worn",
+       "name": "Потёртая сталь",
+       "price": 165,
+       "map": {
+        "blackpaint": "wornsteel",
+        "iron": "wornsteel",
+        "gpudark": "wornsteel"
+       }
+      },
+      {
+       "id": "nickel",
+       "name": "Никель",
+       "price": 240,
+       "map": {
+        "blackpaint": "nickel",
+        "iron": "nickel",
+        "gpudark": "nickel",
+        "steel": "nickel"
+       }
+      },
+      {
+       "id": "brass",
+       "name": "Латунь",
+       "price": 285,
+       "map": {
+        "blackpaint": "finebrass",
+        "iron": "finebrass",
+        "gpudark": "finebrass"
+       }
+      }
+     ]
+    },
+    {
+     "id": "stock",
+     "name": "Ложе винтовки",
+     "base": "Простая доска",
+     "view": {
+      "pos": [
+       0.55,
+       0.5,
+       0.62
+      ],
+      "look": [
+       0.0,
+       0.38,
+       0.14
+      ],
+      "fov": 58,
+      "rack": true
+     },
+     "on": [
+      [
+       "rifle",
+       [
+        "stock_*"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "oak",
+       "name": "Дуб",
+       "price": 120,
+       "map": {
+        "planks": "oak:z",
+        "bench": "oak:z"
+       }
+      },
+      {
+       "id": "walnut",
+       "name": "Орех",
+       "price": 150,
+       "map": {
+        "planks": "walnut:z",
+        "bench": "walnut:z"
+       }
+      },
+      {
+       "id": "ash",
+       "name": "Светлый ясень",
+       "price": 120,
+       "map": {
+        "planks": "ash:z",
+        "bench": "ash:z"
+       }
+      },
+      {
+       "id": "cherry",
+       "name": "Вишня",
+       "price": 150,
+       "map": {
+        "planks": "cherry:z",
+        "bench": "cherry:z"
+       }
+      },
+      {
+       "id": "black",
+       "name": "Морёный дуб",
+       "price": 165,
+       "map": {
+        "planks": "blackoak:z",
+        "bench": "blackoak:z"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "name": "Мастерская",
+   "slots": [
+    {
+     "id": "floor",
+     "name": "Пол",
+     "base": "Каменные плиты",
+     "view": {
+      "pos": [
+       1.55,
+       1.95,
+       2.2
+      ],
+      "look": [
+       0.6,
+       0.0,
+       -0.5
+      ],
+      "fov": 62,
+      "space": "shop"
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "pine",
+       "name": "Скоблёная сосна",
+       "price": 180,
+       "skin": "floor_boards",
+       "hide": [
+        "floor"
+       ],
+       "map": {
+        "floorwood": "floorpine:i"
+       }
+      },
+      {
+       "id": "oak",
+       "name": "Дубовая доска",
+       "price": 225,
+       "skin": "floor_boards",
+       "hide": [
+        "floor"
+       ],
+       "map": {
+        "floorwood": "flooroak:i"
+       }
+      },
+      {
+       "id": "dark",
+       "name": "Тёмная доска",
+       "price": 225,
+       "skin": "floor_boards",
+       "hide": [
+        "floor"
+       ],
+       "map": {
+        "floorwood": "floordark:i"
+       }
+      }
+     ]
+    },
+    {
+     "id": "bench",
+     "name": "Столешница верстака",
+     "base": "Старая доска",
+     "view": {
+      "pos": [
+       0.9,
+       1.75,
+       0.55
+      ],
+      "look": [
+       -0.3,
+       0.85,
+       -1.1
+      ],
+      "fov": 60,
+      "space": "shop"
+     },
+     "on": [
+      [
+       "shop",
+       [
+        "trim"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "oak",
+       "name": "Дуб",
+       "price": 135,
+       "map": {
+        "bench": "oak:i"
+       }
+      },
+      {
+       "id": "walnut",
+       "name": "Орех",
+       "price": 150,
+       "map": {
+        "bench": "walnut:i"
+       }
+      },
+      {
+       "id": "zinc",
+       "name": "Обитый цинком",
+       "price": 165,
+       "map": {
+        "bench": "zinc:i"
+       }
+      }
+     ]
+    },
+    {
+     "id": "shelves",
+     "name": "Полки",
+     "base": "Старая доска",
+     "view": {
+      "pos": [
+       0.2,
+       1.55,
+       0.6
+      ],
+      "look": [
+       -2.6,
+       1.25,
+       -0.3
+      ],
+      "fov": 62,
+      "space": "shop"
+     },
+     "on": [
+      [
+       "shop",
+       [
+        "shelves"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "oak",
+       "name": "Дуб",
+       "price": 150,
+       "map": {
+        "planks": "oak:zi"
+       }
+      },
+      {
+       "id": "walnut",
+       "name": "Орех",
+       "price": 180,
+       "map": {
+        "planks": "walnut:zi"
+       }
+      },
+      {
+       "id": "black",
+       "name": "Морёный дуб",
+       "price": 180,
+       "map": {
+        "planks": "blackoak:zi"
+       }
+      }
+     ]
+    },
+    {
+     "id": "lamps",
+     "name": "Лампы",
+     "base": "Бронза",
+     "view": {
+      "pos": [
+       1.0,
+       1.45,
+       0.3
+      ],
+      "look": [
+       -0.35,
+       1.75,
+       -1.5
+      ],
+      "fov": 58,
+      "space": "shop"
+     },
+     "on": [
+      [
+       "shop",
+       [
+        "lamp",
+        "rack_lamps"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "white",
+       "name": "Белая эмаль",
+       "price": 90,
+       "map": {
+        "bronze": "enamelwhite",
+        "enamel": "enamelwhite"
+       }
+      },
+      {
+       "id": "green",
+       "name": "Зелёная эмаль",
+       "price": 90,
+       "map": {
+        "bronze": "enamelgreen",
+        "enamel": "enamelgreen"
+       }
+      },
+      {
+       "id": "brass",
+       "name": "Латунь",
+       "price": 150,
+       "map": {
+        "bronze": "finebrass:i",
+        "enamel": "finebrass:i"
+       }
+      },
+      {
+       "id": "copper",
+       "name": "Медь",
+       "price": 150,
+       "map": {
+        "bronze": "finecopper:i",
+        "enamel": "finecopper:i"
+       }
+      }
+     ]
+    },
+    {
+     "id": "blanket",
+     "name": "Одеяло",
+     "base": "Старое сукно",
+     "view": {
+      "pos": [
+       0.75,
+       1.35,
+       0.55
+      ],
+      "look": [
+       2.2,
+       0.45,
+       1.6
+      ],
+      "fov": 58,
+      "space": "shop"
+     },
+     "on": [
+      [
+       "shop",
+       [
+        "things"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "linen",
+       "name": "Небелёный лён",
+       "price": 75,
+       "map": {
+        "blanket": "linen"
+       }
+      },
+      {
+       "id": "grey",
+       "name": "Серая шерсть",
+       "price": 90,
+       "map": {
+        "blanket": "woolgrey"
+       }
+      },
+      {
+       "id": "red",
+       "name": "Тёмно-красная шерсть",
+       "price": 90,
+       "map": {
+        "blanket": "woolred"
+       }
+      },
+      {
+       "id": "blue",
+       "name": "Синяя шерсть",
+       "price": 90,
+       "map": {
+        "blanket": "woolblue"
+       }
+      }
+     ]
+    },
+    {
+     "id": "rug",
+     "name": "Половик",
+     "base": "Голый пол",
+     "view": {
+      "pos": [
+       1.35,
+       1.8,
+       1.55
+      ],
+      "look": [
+       0.42,
+       0.0,
+       0.78
+      ],
+      "fov": 64,
+      "space": "shop"
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "jute",
+       "name": "Джутовый",
+       "price": 90,
+       "skin": "rug",
+       "map": {
+        "rugwool": "jute",
+        "rugfringe": "jute"
+       }
+      },
+      {
+       "id": "red",
+       "name": "Тёмно-красный",
+       "price": 135,
+       "skin": "rug",
+       "map": {
+        "rugwool": "woolred",
+        "rugfringe": "linen"
+       }
+      },
+      {
+       "id": "blue",
+       "name": "Синий",
+       "price": 135,
+       "skin": "rug",
+       "map": {
+        "rugwool": "woolblue",
+        "rugfringe": "linen"
+       }
+      }
+     ]
+    },
+    {
+     "id": "chair",
+     "name": "Кресло",
+     "base": "Пустой угол",
+     "view": {
+      "pos": [
+       0.1,
+       1.35,
+       0.75
+      ],
+      "look": [
+       2.0,
+       0.5,
+       -0.55
+      ],
+      "fov": 56,
+      "space": "shop"
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "rocking",
+       "name": "Качалка",
+       "price": 210,
+       "prop": [
+        "Rockingchair_01",
+        [
+         1.95,
+         0.0,
+         -0.55
+        ],
+        -68.0,
+        0.92
+       ]
+      },
+      {
+       "id": "soft",
+       "name": "Мягкое кресло",
+       "price": 270,
+       "prop": [
+        "ArmChair_01",
+        [
+         2.05,
+         0.0,
+         -0.55
+        ],
+        -72.0,
+        0.92
+       ]
+      },
+      {
+       "id": "green",
+       "name": "Зелёное кресло",
+       "price": 270,
+       "prop": [
+        "GreenChair_01",
+        [
+         2.05,
+         0.0,
+         -0.55
+        ],
+        -72.0,
+        0.95
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stove",
+     "name": "Печка",
+     "base": "Бухта троса",
+     "view": {
+      "pos": [
+       -0.75,
+       1.45,
+       0.1
+      ],
+      "look": [
+       -1.95,
+       0.6,
+       -2.1
+      ],
+      "fov": 50,
+      "space": "shop"
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "iron",
+       "name": "Чугунная печка с чайником",
+       "price": 315,
+       "skin": [
+        "stove",
+        "stove_glow",
+        "stove_plate",
+        "kettle"
+       ],
+       "hide": [
+        "coil"
+       ],
+       "glow": [
+        -1.99,
+        0.42,
+        -1.72
+       ],
+       "map": {
+        "kettlepaint": "enamelblue",
+        "stoveiron": "stoveiron:i",
+        "sheetzinc": "zinc:i"
+       }
+      },
+      {
+       "id": "green",
+       "name": "Печка в зелёной эмали",
+       "price": 390,
+       "skin": [
+        "stove",
+        "stove_glow",
+        "stove_plate",
+        "kettle"
+       ],
+       "hide": [
+        "coil"
+       ],
+       "glow": [
+        -1.99,
+        0.42,
+        -1.72
+       ],
+       "map": {
+        "kettlepaint": "enamelwhite",
+        "stoveiron": "enamelgreen",
+        "sheetzinc": "zinc:i"
+       }
+      }
+     ]
+    },
+    {
+     "id": "wall",
+     "name": "Стена у кровати",
+     "base": "Голый камень",
+     "view": {
+      "pos": [
+       0.95,
+       1.6,
+       1.7
+      ],
+      "look": [
+       2.7,
+       1.65,
+       1.75
+      ],
+      "fov": 50,
+      "space": "shop"
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "picture",
+       "name": "Картина с тихой рекой",
+       "price": 165,
+       "prop": [
+        "fancy_picture_frame_01",
+        [
+         2.772,
+         1.72,
+         1.86
+        ],
+        -90.0,
+        1.15
+       ]
+      }
+     ]
+    },
+    {
+     "id": "music",
+     "name": "У окна",
+     "base": "Голый камень",
+     "view": {
+      "pos": [
+       1.1,
+       1.6,
+       -0.3
+      ],
+      "look": [
+       2.7,
+       1.55,
+       -0.72
+      ],
+      "fov": 46,
+      "space": "shop"
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "ukulele",
+       "name": "Укулеле на гвозде",
+       "price": 135,
+       "prop": [
+        "Ukulele_01",
+        [
+         2.752,
+         1.62,
+         -0.7
+        ],
+        -90.0,
+        1.15
+       ]
+      }
+     ]
+    },
+    {
+     "id": "plant",
+     "name": "Бочка",
+     "base": "Пустая бочка",
+     "view": {
+      "pos": [
+       1.2,
+       1.45,
+       -1.2
+      ],
+      "look": [
+       2.42,
+       0.95,
+       -2.3
+      ],
+      "fov": 46,
+      "space": "shop"
+     },
+     "on": [],
+     "options": [
+      {
+       "id": "aloe",
+       "name": "Алоэ в горшке",
+       "price": 75,
+       "prop": [
+        "potted_plant_04",
+        [
+         2.4,
+         0.82,
+         -2.28
+        ],
+        30.0,
+        1.25
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "card",
+   "name": "Комната с витриной",
+   "slots": [
+    {
+     "id": "case",
+     "name": "Рама витрины",
+     "base": "Старая краска",
+     "view": {
+      "pos": [
+       1.35,
+       1.75,
+       1.75
+      ],
+      "look": [
+       0,
+       1.35,
+       0
+      ],
+      "fov": 56,
+      "space": "card"
+     },
+     "on": [
+      [
+       "card",
+       [
+        "case"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "blued",
+       "name": "Воронёная сталь",
+       "price": 240,
+       "map": {
+        "casepaint": "blued:i"
+       }
+      },
+      {
+       "id": "brass",
+       "name": "Латунь",
+       "price": 360,
+       "map": {
+        "casepaint": "finebrass:i"
+       }
+      },
+      {
+       "id": "bronze",
+       "name": "Бронза",
+       "price": 330,
+       "map": {
+        "casepaint": "finebronze:i"
+       }
+      },
+      {
+       "id": "copper",
+       "name": "Медь",
+       "price": 330,
+       "map": {
+        "casepaint": "finecopper:i"
+       }
+      }
+     ]
+    },
+    {
+     "id": "plaque",
+     "name": "Табличка",
+     "base": "Белая эмаль",
+     "view": {
+      "pos": [
+       0.25,
+       1.25,
+       1.25
+      ],
+      "look": [
+       0,
+       0.95,
+       0.4
+      ],
+      "fov": 46,
+      "space": "card"
+     },
+     "on": [
+      [
+       "card",
+       [
+        "plaque"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "brass",
+       "name": "Латунь",
+       "price": 150,
+       "map": {
+        "enamel": "finebrass:i"
+       }
+      },
+      {
+       "id": "nickel",
+       "name": "Никель",
+       "price": 135,
+       "map": {
+        "enamel": "nickel:i"
+       }
+      },
+      {
+       "id": "steel",
+       "name": "Сталь",
+       "price": 105,
+       "map": {
+        "enamel": "wornsteel:i"
+       }
+      }
+     ]
+    },
+    {
+     "id": "trim",
+     "name": "Обшивка стен",
+     "base": "Побелённая доска",
+     "view": {
+      "pos": [
+       1.2,
+       1.9,
+       1.9
+      ],
+      "look": [
+       -1.6,
+       1.2,
+       -2.0
+      ],
+      "fov": 66,
+      "space": "card"
+     },
+     "on": [
+      [
+       "card",
+       [
+        "trim"
+       ]
+      ]
+     ],
+     "options": [
+      {
+       "id": "oak",
+       "name": "Дуб",
+       "price": 240,
+       "map": {
+        "wainscot": "panel_oak:i"
+       }
+      },
+      {
+       "id": "walnut",
+       "name": "Орех",
+       "price": 270,
+       "map": {
+        "wainscot": "panel_walnut:i"
+       }
+      },
+      {
+       "id": "black",
+       "name": "Морёный дуб",
+       "price": 270,
+       "map": {
+        "wainscot": "panel_black:i"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

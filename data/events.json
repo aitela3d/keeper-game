@@ -1,0 +1,12 @@
+{
+ "note": "Редкие события. first_hours: когда может прийти первое, gap_hours: пауза между ними в часах игры. time: части суток, weather: какая погода нужна, secs: сколько длится, fade: плавное начало и конец. by: если к этому часу игры события ещё не было, оно приходит в ближайшую подходящую часть суток. set: чем подменяется погода. loot, bite, supply: влияние на добычу.",
+ "first_hours": [1.2, 1.8],
+ "gap_hours": [1.7, 3.1],
+ "events": [
+  {"id": "stars", "by": 9.0, "name": "Звёздный дождь", "time": ["night"], "weather": "clear", "secs": [150, 240], "fade": 14, "weight": 10, "meteors": 0.85, "loot": {"strange": 1.7}},
+  {"id": "calm", "name": "Мёртвый штиль", "time": ["dawn", "day", "dusk"], "weather": "haze", "secs": [170, 260], "fade": 45, "weight": 10, "set": {"sea_state": 0.05, "gale": 0.0, "density": 1.5, "clouds": 0.35}, "hush": 0.9, "loot": {"parts": 1.8}, "bite": 0.85},
+  {"id": "plankton", "by": 6.0, "name": "Светящийся планктон", "time": ["night"], "weather": "overcast", "secs": [180, 280], "fade": 30, "weight": 10, "plankton": 1.0, "set": {"sea_state": 0.75}, "bite": 0.6},
+  {"id": "aurora", "by": 3.0, "name": "Северное сияние", "time": ["night"], "weather": "clear", "secs": [170, 260], "fade": 35, "weight": 9, "aurora": 1.0, "loot": {"strange": 1.4}},
+  {"id": "shoal", "name": "Большой косяк", "time": ["dawn", "day", "dusk"], "weather": "overcast", "secs": [150, 220], "fade": 20, "weight": 10, "shoal": 1.0, "bite": 0.3}
+ ]
+}
